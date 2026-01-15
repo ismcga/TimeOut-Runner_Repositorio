@@ -1,0 +1,1664 @@
+fileFormatVersion: 2
+guid: 439d771fad691654ba2578f6e24f77bb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5162165595856147581
+    second: correr personaje-Photoroom_0
+  - first:
+      213: -6742371915256107721
+    second: correr personaje-Photoroom_1
+  - first:
+      213: -837594788298400138
+    second: correr personaje-Photoroom_2
+  - first:
+      213: 4019470307394758348
+    second: correr personaje-Photoroom_3
+  - first:
+      213: -8700024209891485717
+    second: correr personaje-Photoroom_4
+  - first:
+      213: 8438655136919028793
+    second: correr personaje-Photoroom_5
+  - first:
+      213: 7658214929605697829
+    second: correr personaje-Photoroom_6
+  - first:
+      213: -7351275020261234972
+    second: correr personaje-Photoroom_7
+  - first:
+      213: -3750302807537584525
+    second: correr personaje-Photoroom_8
+  - first:
+      213: -1701577025068735914
+    second: correr personaje-Photoroom_9
+  - first:
+      213: -2704908829088957546
+    second: correr personaje-Photoroom_10
+  - first:
+      213: -4293514691866953275
+    second: correr personaje-Photoroom_11
+  - first:
+      213: 3148565413941481439
+    second: correr personaje-Photoroom_12
+  - first:
+      213: -297097837296731436
+    second: correr personaje-Photoroom_13
+  - first:
+      213: -2251700302565253512
+    second: correr personaje-Photoroom_14
+  - first:
+      213: 909802745984176655
+    second: correr personaje-Photoroom_15
+  - first:
+      213: 5560252406778236457
+    second: correr personaje-Photoroom_16
+  - first:
+      213: 5882584365804268204
+    second: correr personaje-Photoroom_17
+  - first:
+      213: 2445838284668212187
+    second: correr personaje-Photoroom_18
+  - first:
+      213: 4076045528202953132
+    second: correr personaje-Photoroom_19
+  - first:
+      213: -4734866578811052867
+    second: correr personaje-Photoroom_20
+  - first:
+      213: 4236110143411459841
+    second: correr personaje-Photoroom_21
+  - first:
+      213: -1407162466814756597
+    second: correr personaje-Photoroom_22
+  - first:
+      213: 2245607578972106233
+    second: correr personaje-Photoroom_23
+  - first:
+      213: -1750521487371929512
+    second: correr personaje-Photoroom_24
+  - first:
+      213: 5004923046455266178
+    second: correr personaje-Photoroom_25
+  - first:
+      213: -7458005912657147480
+    second: correr personaje-Photoroom_26
+  - first:
+      213: -3201322793768596563
+    second: correr personaje-Photoroom_27
+  - first:
+      213: 2222643902157416952
+    second: correr personaje-Photoroom_28
+  - first:
+      213: -7074914423004413574
+    second: correr personaje-Photoroom_29
+  - first:
+      213: 9155830874258566035
+    second: correr personaje-Photoroom_30
+  - first:
+      213: -4486689584767492505
+    second: correr personaje-Photoroom_31
+  - first:
+      213: -1450253843949141974
+    second: correr personaje-Photoroom_32
+  - first:
+      213: 8976769477587305195
+    second: correr personaje-Photoroom_33
+  - first:
+      213: -5681322602551122449
+    second: correr personaje-Photoroom_34
+  - first:
+      213: 5209085417244614607
+    second: correr personaje-Photoroom_35
+  - first:
+      213: 4152256078163415031
+    second: correr personaje-Photoroom_36
+  - first:
+      213: 178122751780022096
+    second: correr personaje-Photoroom_37
+  - first:
+      213: -5086244366648944041
+    second: correr personaje-Photoroom_38
+  - first:
+      213: 8375164863378205817
+    second: correr personaje-Photoroom_39
+  - first:
+      213: -4286705908141968290
+    second: correr personaje-Photoroom_40
+  - first:
+      213: -5564526487518593382
+    second: correr personaje-Photoroom_41
+  - first:
+      213: -8828665123809796994
+    second: correr personaje-Photoroom_42
+  - first:
+      213: 3804079142107293007
+    second: correr personaje-Photoroom_43
+  - first:
+      213: -7650280602678285601
+    second: correr personaje-Photoroom_44
+  - first:
+      213: -8740556892488310427
+    second: correr personaje-Photoroom_45
+  - first:
+      213: 4293312901648816562
+    second: correr personaje-Photoroom_46
+  - first:
+      213: -6859097141263312179
+    second: correr personaje-Photoroom_47
+  - first:
+      213: 3760384638396149487
+    second: correr personaje-Photoroom_48
+  - first:
+      213: 1820465236729038482
+    second: correr personaje-Photoroom_49
+  - first:
+      213: -976929872808675288
+    second: correr personaje-Photoroom_50
+  - first:
+      213: 4661888743569620126
+    second: correr personaje-Photoroom_51
+  - first:
+      213: 5093917150145731589
+    second: correr personaje-Photoroom_52
+  - first:
+      213: 5054215511986547
+    second: correr personaje-Photoroom_53
+  - first:
+      213: 8690758196952929220
+    second: correr personaje-Photoroom_54
+  - first:
+      213: -5532121319513661431
+    second: correr personaje-Photoroom_55
+  - first:
+      213: 6280771540098571287
+    second: correr personaje-Photoroom_56
+  - first:
+      213: 4167273887070079186
+    second: correr personaje-Photoroom_57
+  - first:
+      213: 7876112379322715406
+    second: correr personaje-Photoroom_58
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1113
+        width: 167
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38b604badbd4c58b0800000000000000
+      internalID: -5162165595856147581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_1
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 1097
+        width: 132
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73de69737784e62a0800000000000000
+      internalID: -6742371915256107721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_2
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1093
+        width: 138
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67e51c15af34064f0800000000000000
+      internalID: -837594788298400138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_3
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 1095
+        width: 133
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc6ae71d2f608c730800000000000000
+      internalID: 4019470307394758348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_4
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 1110
+        width: 150
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be79e18631e434780800000000000000
+      internalID: -8700024209891485717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_5
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 912
+        width: 133
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 934851a13202c1570800000000000000
+      internalID: 8438655136919028793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_6
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 912
+        width: 139
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 521adbc47e1774a60800000000000000
+      internalID: 7658214929605697829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_7
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 918
+        width: 132
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e6602b51560bf990800000000000000
+      internalID: -7351275020261234972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_8
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 931
+        width: 134
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 376729c677f34fbc0800000000000000
+      internalID: -3750302807537584525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_9
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 930
+        width: 138
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 652efc606b8c268e0800000000000000
+      internalID: -1701577025068735914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_10
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 746
+        width: 138
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69bb55c40cb367ad0800000000000000
+      internalID: -2704908829088957546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_11
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 745
+        width: 137
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c97951c22f5a64c0800000000000000
+      internalID: -4293514691866953275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_12
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 747
+        width: 138
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdf001aef83f1bb20800000000000000
+      internalID: 3148565413941481439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_13
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 746
+        width: 137
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4da3460571f70ebf0800000000000000
+      internalID: -297097837296731436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_14
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 747
+        width: 138
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87e55fc318a50c0e0800000000000000
+      internalID: -2251700302565253512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_15
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 583
+        width: 73
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f02df02f6c440ac00800000000000000
+      internalID: 909802745984176655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_16
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 606
+        width: 54
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e078fba1cf92d40800000000000000
+      internalID: 5560252406778236457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_17
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 632
+        width: 85
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caaa70d305323a150800000000000000
+      internalID: 5882584365804268204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_18
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 651
+        width: 79
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd313b716fc51f120800000000000000
+      internalID: 2445838284668212187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_19
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 656
+        width: 78
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca14bd4efc5019830800000000000000
+      internalID: 4076045528202953132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_20
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 474
+        width: 78
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbc1917deef5a4eb0800000000000000
+      internalID: -4734866578811052867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_21
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 473
+        width: 78
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10718774bbfa9ca30800000000000000
+      internalID: 4236110143411459841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_22
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 376
+        width: 80
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b097e302131c87ce0800000000000000
+      internalID: -1407162466814756597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_23
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 363
+        width: 109
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fdae8102300a2f10800000000000000
+      internalID: 2245607578972106233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_24
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 412
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 858f18d5bf5e4b7e0800000000000000
+      internalID: -1750521487371929512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_25
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 376
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28bc1285efe057540800000000000000
+      internalID: 5004923046455266178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_26
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 363
+        width: 79
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a9ce4bf227df7890800000000000000
+      internalID: -7458005912657147480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_27
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 376
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dabcf0261ed9293d0800000000000000
+      internalID: -3201322793768596563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_28
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 212
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f9e74a5ada68de10800000000000000
+      internalID: 2222643902157416952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_29
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 180
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a71c88811dad0dd90800000000000000
+      internalID: -7074914423004413574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_30
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 180
+        width: 78
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b6cb3abab001f70800000000000000
+      internalID: 9155830874258566035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_31
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 180
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e1d7a18931cb1c0800000000000000
+      internalID: -4486689584767492505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_32
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 180
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a20444d00d9afdbe0800000000000000
+      internalID: -1450253843949141974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_33
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 180
+        width: 79
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be209266744e39c70800000000000000
+      internalID: 8976769477587305195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_34
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 179
+        width: 26
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe5ea84a133e721b0800000000000000
+      internalID: -5681322602551122449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_35
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 180
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcf588b86936a4840800000000000000
+      internalID: 5209085417244614607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_36
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 180
+        width: 79
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff036b47e6cf9930800000000000000
+      internalID: 4152256078163415031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_37
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 179
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0576342f2b1d87200800000000000000
+      internalID: 178122751780022096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_38
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 180
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75ade0552b70a69b0800000000000000
+      internalID: -5086244366648944041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_39
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 180
+        width: 77
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97cadf8d1109a3470800000000000000
+      internalID: 8375164863378205817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_40
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 179
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5431a040bf8284c0800000000000000
+      internalID: -4286705908141968290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_41
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 180
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9eb33844a4d6c2b0800000000000000
+      internalID: -5564526487518593382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_42
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 180
+        width: 79
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7cdf6e98d74a7580800000000000000
+      internalID: -8828665123809796994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_43
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 180
+        width: 30
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4527ca23ddcac430800000000000000
+      internalID: 3804079142107293007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 45
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdaac45235eb4d590800000000000000
+      internalID: -7650280602678285601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_45
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 0
+        width: 79
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5616424d0dd43b680800000000000000
+      internalID: -8740556892488310427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_46
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 0
+        width: 31
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b9116c4659e49b30800000000000000
+      internalID: 4293312901648816562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_47
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 0
+        width: 30
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dca5a17bd779fc0a0800000000000000
+      internalID: -6859097141263312179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_48
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fee207eb7e19f2430800000000000000
+      internalID: 3760384638396149487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_49
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 0
+        width: 30
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2968e21dc77934910800000000000000
+      internalID: 1820465236729038482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_50
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 0
+        width: 30
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82875c8e47f3172f0800000000000000
+      internalID: -976929872808675288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_51
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 0
+        width: 79
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9cfbdecc1b52b040800000000000000
+      internalID: 4661888743569620126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_52
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 0
+        width: 31
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50cd4b9c8aa31b640800000000000000
+      internalID: 5093917150145731589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_53
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 0
+        width: 30
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 371d53048c4f11000800000000000000
+      internalID: 5054215511986547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_54
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 0
+        width: 80
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c39136d886cb9870800000000000000
+      internalID: 8690758196952929220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_55
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 0
+        width: 32
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 900e50868f4f933b0800000000000000
+      internalID: -5532121319513661431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_56
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 0
+        width: 29
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71c55f25078c92750800000000000000
+      internalID: 6280771540098571287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_57
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 0
+        width: 80
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d8c298658125d930800000000000000
+      internalID: 4167273887070079186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: correr personaje-Photoroom_58
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 0
+        width: 34
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0d4694ca729d4d60800000000000000
+      internalID: 7876112379322715406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      correr personaje-Photoroom_0: -5162165595856147581
+      correr personaje-Photoroom_1: -6742371915256107721
+      correr personaje-Photoroom_10: -2704908829088957546
+      correr personaje-Photoroom_11: -4293514691866953275
+      correr personaje-Photoroom_12: 3148565413941481439
+      correr personaje-Photoroom_13: -297097837296731436
+      correr personaje-Photoroom_14: -2251700302565253512
+      correr personaje-Photoroom_15: 909802745984176655
+      correr personaje-Photoroom_16: 5560252406778236457
+      correr personaje-Photoroom_17: 5882584365804268204
+      correr personaje-Photoroom_18: 2445838284668212187
+      correr personaje-Photoroom_19: 4076045528202953132
+      correr personaje-Photoroom_2: -837594788298400138
+      correr personaje-Photoroom_20: -4734866578811052867
+      correr personaje-Photoroom_21: 4236110143411459841
+      correr personaje-Photoroom_22: -1407162466814756597
+      correr personaje-Photoroom_23: 2245607578972106233
+      correr personaje-Photoroom_24: -1750521487371929512
+      correr personaje-Photoroom_25: 5004923046455266178
+      correr personaje-Photoroom_26: -7458005912657147480
+      correr personaje-Photoroom_27: -3201322793768596563
+      correr personaje-Photoroom_28: 2222643902157416952
+      correr personaje-Photoroom_29: -7074914423004413574
+      correr personaje-Photoroom_3: 4019470307394758348
+      correr personaje-Photoroom_30: 9155830874258566035
+      correr personaje-Photoroom_31: -4486689584767492505
+      correr personaje-Photoroom_32: -1450253843949141974
+      correr personaje-Photoroom_33: 8976769477587305195
+      correr personaje-Photoroom_34: -5681322602551122449
+      correr personaje-Photoroom_35: 5209085417244614607
+      correr personaje-Photoroom_36: 4152256078163415031
+      correr personaje-Photoroom_37: 178122751780022096
+      correr personaje-Photoroom_38: -5086244366648944041
+      correr personaje-Photoroom_39: 8375164863378205817
+      correr personaje-Photoroom_4: -8700024209891485717
+      correr personaje-Photoroom_40: -4286705908141968290
+      correr personaje-Photoroom_41: -5564526487518593382
+      correr personaje-Photoroom_42: -8828665123809796994
+      correr personaje-Photoroom_43: 3804079142107293007
+      correr personaje-Photoroom_44: -7650280602678285601
+      correr personaje-Photoroom_45: -8740556892488310427
+      correr personaje-Photoroom_46: 4293312901648816562
+      correr personaje-Photoroom_47: -6859097141263312179
+      correr personaje-Photoroom_48: 3760384638396149487
+      correr personaje-Photoroom_49: 1820465236729038482
+      correr personaje-Photoroom_5: 8438655136919028793
+      correr personaje-Photoroom_50: -976929872808675288
+      correr personaje-Photoroom_51: 4661888743569620126
+      correr personaje-Photoroom_52: 5093917150145731589
+      correr personaje-Photoroom_53: 5054215511986547
+      correr personaje-Photoroom_54: 8690758196952929220
+      correr personaje-Photoroom_55: -5532121319513661431
+      correr personaje-Photoroom_56: 6280771540098571287
+      correr personaje-Photoroom_57: 4167273887070079186
+      correr personaje-Photoroom_58: 7876112379322715406
+      correr personaje-Photoroom_6: 7658214929605697829
+      correr personaje-Photoroom_7: -7351275020261234972
+      correr personaje-Photoroom_8: -3750302807537584525
+      correr personaje-Photoroom_9: -1701577025068735914
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
